@@ -13,11 +13,15 @@
 <nav class="esn" aria-label="Juniorun Gurgaon 2027 pages">
     <div class="wrap esn-in">
         <a class="esn-ev" href="<?= base_url('/events/juniorun-gurgaon-2027'); ?>">Overview</a>
-        <div class="esn-tabs">
-            <a href="<?= base_url('/events/juniorun-gurgaon-2027/bib-expo'); ?>">Bib Expo</a>
-            <a href="<?= base_url('/events/juniorun-gurgaon-2027/race-day-information'); ?>">Race Day Info</a>
-            <a class="on" href="<?= base_url('/events/juniorun-gurgaon-2027/faqs'); ?>" aria-current="page">FAQs</a>
-        </div>
+        <div class="esn-tabs"></div>
+        <details class="esn-jump">
+            <summary>RUNNER INFORMATION</summary>
+            <nav aria-label="On this page">
+                <a href="<?= base_url('/events/juniorun-gurgaon-2027/bib-expo'); ?>">Bib Expo</a>
+                <a href="<?= base_url('/events/juniorun-gurgaon-2027/race-day-information'); ?>">Race Day Info</a>
+                <a href="<?= base_url('/events/juniorun-gurgaon-2027/faqs'); ?>">FAQs</a>
+            </nav>
+        </details>
     </div>
 </nav>
 
