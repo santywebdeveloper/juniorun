@@ -37,19 +37,19 @@
                         <tbody>
                             <tr>
                                 <td>Costume Run</td>
-                                <td><span class="tbc">To be confirmed</span></td>
+                                <td><span class="tbc">7:45 AM</span></td>
                             </tr>
                             <tr>
                                 <td>The Starters · 3 KM</td>
-                                <td><span class="tbc">To be confirmed</span></td>
+                                <td><span class="tbc">7:10 AM</span></td>
                             </tr>
                             <tr>
                                 <td>The Edge · 5 KM</td>
-                                <td><span class="tbc">To be confirmed</span></td>
+                                <td><span class="tbc">6:50 AM</span></td>
                             </tr>
                             <tr>
                                 <td>The Champs · 10 KM</td>
-                                <td><span class="tbc">To be confirmed</span></td>
+                                <td><span class="tbc">6:30 AM</span></td>
                             </tr>
                         </tbody>
                     </table>
@@ -68,19 +68,19 @@
                         <tbody>
                             <tr>
                                 <td>Costume Run</td>
-                                <td><span class="tbc">To be confirmed</span></td>
+                                <td><span class="tbc">-</span></td>
                             </tr>
                             <tr>
                                 <td>The Starters · 3 KM</td>
-                                <td><span class="tbc">To be confirmed</span></td>
+                                <td><span class="tbc">-</span></td>
                             </tr>
                             <tr>
                                 <td>The Edge · 5 KM</td>
-                                <td><span class="tbc">To be confirmed</span></td>
+                                <td><span class="tbc">-</span></td>
                             </tr>
                             <tr>
                                 <td>The Champs · 10 KM</td>
-                                <td><span class="tbc">To be confirmed</span></td>
+                                <td><span class="tbc">-</span></td>
                             </tr>
                         </tbody>
                     </table>

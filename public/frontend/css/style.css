@@ -158,7 +158,7 @@ body{overflow-x:clip}
 
 /* Home countdown */
 .nx{position:relative;background:var(--soft);padding:62px 0 60px}
-.nx::before{content:"";position:absolute;inset:0 0 auto;height:14px;background:repeating-conic-gradient(#1B1538 0 25%,var(--soft) 0 50%) 0 0/28px 28px}
+/* .nx::before{content:"";position:absolute;inset:0 0 auto;height:14px;background:repeating-conic-gradient(#1B1538 0 25%,var(--soft) 0 50%) 0 0/28px 28px} */
 .shead{margin-bottom:26px}.shead h2{margin:6px 0 0}
 .evgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,430px),1fr));gap:24px}
 .evw{container-type:inline-size}
@@ -201,7 +201,7 @@ body{overflow-x:clip}
 
 /* About juniorun */
 .ab-hero{background:#1B1538;color:#FFF7E3;padding:64px 0 56px;background-image:radial-gradient(circle,rgba(255,199,44,.18) 2px,transparent 3px),radial-gradient(circle,rgba(255,62,138,.2) 2px,transparent 3px);background-size:46px 46px,70px 70px;background-position:0 0,23px 31px;position:relative}
-.ab-hero::after{content:"";position:absolute;inset:auto 0 0;height:14px;background:repeating-conic-gradient(#FFF7E3 0 25%,#1B1538 0 50%) 0 0/28px 28px}
+/* .ab-hero::after{content:"";position:absolute;inset:auto 0 0;height:14px;background:repeating-conic-gradient(#FFF7E3 0 25%,#1B1538 0 50%) 0 0/28px 28px} */
 .stk{display:inline-block;background:var(--ye);color:#1B1538;font:800 15px "Baloo 2",sans-serif;letter-spacing:.1em;text-transform:uppercase;padding:6px 16px;border-radius:999px;rotate:-3deg;margin:0 0 14px}
 .ab-hero h1{color:#fff;font-size:clamp(40px,7vw,60px);line-height:1;margin:0}.ab-hero .sub{font-size:20px;color:#E4E0F5;margin:14px 0 0}
 .lbl2{color:var(--pk);font-weight:800;letter-spacing:.14em;font-size:13px;text-transform:uppercase;margin:0}
@@ -281,8 +281,8 @@ body{overflow-x:clip}
 @media(max-width:960px){.evi{grid-template-columns:1fr}.evs{aspect-ratio:16/9}.sarr{width:38px;height:38px;font-size:24px}}
 
 
-.evs{position:relative;aspect-ratio:16/6;min-height:300px;overflow:hidden}
-.evs{display:flex;flex-wrap:wrap;gap:14px;padding-top:2px}
+/* .evs{position:relative;aspect-ratio:16/6;min-height:300px;overflow:hidden} */
+/* .evs{display:flex;flex-wrap:wrap;gap:14px;padding-top:2px} */
 
 .cdcard{background:var(--card);color:var(--ink);border:3px solid #fff;border-radius:26px;padding:28px 24px;text-align:center;box-shadow:0 10px 0 rgba(0,0,0,.35)}
 .cdt{font:800 18px "Baloo 2",sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--pk);margin:0 0 14px}.cdd{margin:16px 0 0;color:var(--mute);font-weight:700}
@@ -307,7 +307,7 @@ body{overflow-x:clip}
 }
 
 .ev-info{position:relative;background:var(--soft);background-image:none;color:var(--ink);padding:78px 0 64px}
-.ev-info::before{content:"";position:absolute;inset:0 0 auto;height:14px;background:repeating-conic-gradient(#1B1538 0 25%,var(--soft) 0 50%) 0 0/28px 28px}
+/* .ev-info::before{content:"";position:absolute;inset:0 0 auto;height:14px;background:repeating-conic-gradient(#1B1538 0 25%,var(--soft) 0 50%) 0 0/28px 28px} */
 .ev-info h1{color:var(--ink)}.ev-info .crumb{color:var(--mute)}.ev-info .crumb a{color:var(--pk)}
 .ev-info .facts span{background:var(--card);border:1px solid rgba(27,21,56,.14);color:var(--ink);backdrop-filter:none;box-shadow:0 4px 14px rgba(27,21,56,.06)}
 .cdcard{border:1px solid rgba(27,21,56,.14);box-shadow:0 10px 30px rgba(27,21,56,.08)}
@@ -358,7 +358,8 @@ body{overflow-x:clip}
 @media(max-width:700px){.epn-in{grid-template-columns:1fr}.epn-r,.epn-b{text-align:left}.esn{top:76px}}
 
 /* Race Day Information */
-.rd-times{padding:70px 0 40px}.rdg{display:grid;grid-template-columns:1fr 1fr;gap:26px}.rdg>div{display:flex}
+.rd-times{padding:70px 0 40px}
+.rdg{display:grid;grid-template-columns:1fr 1fr;gap:26px}.rdg>div{display:flex}
 .rdt{width:100%;background:var(--card);border:3px solid var(--ink);border-radius:26px;padding:26px;box-shadow:0 8px 0 var(--ink)}.rdt h3{font-size:26px;margin:0 0 14px}
 .rdt table{width:100%;border-collapse:collapse}.rdt th{text-align:left;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);padding:8px 0;border-bottom:3px solid var(--ink)}
 .rdt td{padding:14px 0;border-bottom:1px dashed rgba(27,21,56,.25);font-weight:800}.rdt tr:last-child td{border:0}.rdt td:last-child,.rdt th:last-child{text-align:right}
@@ -429,3 +430,35 @@ a.sc:hover{transform:translateX(6px);background:var(--ye)}.sc svg{width:26px;hei
     #mnav:checked~.nav .item{order:3}
     #mnav:checked~.m-bar{display:none}
 }
+
+.evs-santy{aspect-ratio: 16 / 9;max-height: 720px;overflow: hidden;}
+
+/* Events section: Upcoming / Completed tabs (CSS only) */
+.evs{padding:76px 0 80px}.evt-r{position:absolute;opacity:0;pointer-events:none}
+.evs-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:30px}
+.evs-head h2{font-size:clamp(38px,6vw,48px);line-height:1;margin:6px 0 0}
+.evs-side{display:flex;flex-direction:column;align-items:flex-end;gap:22px}
+.viewall{color:var(--pk);font-weight:800;font-size:16px;border-bottom:3px solid var(--pk);cursor:pointer;line-height:1.3}.viewall:hover{color:var(--ink);border-color:var(--ink)}
+.v-less{display:none}#evAll:checked ~ .evs-head .v-more{display:none}#evAll:checked ~ .evs-head .v-less{display:inline}
+.evtabs{display:inline-flex;border:3px solid var(--ink);border-radius:999px;background:var(--card);padding:4px;gap:4px}
+.evtabs label{cursor:pointer;border-radius:999px;padding:8px 20px;font-weight:800;font-size:14px;white-space:nowrap;transition:background .2s}
+.evtabs label:hover{background:var(--soft)}
+#tabUp:checked ~ .evs-head label[for=tabUp],#tabDone:checked ~ .evs-head label[for=tabDone]{background:var(--pk);color:#fff}
+#tabUp:focus-visible ~ .evs-head label[for=tabUp],#tabDone:focus-visible ~ .evs-head label[for=tabDone]{outline:3px solid var(--ink);outline-offset:2px}
+.h-done,.p-done{display:none}
+#tabDone:checked ~ .evs-head .h-up{display:none}#tabDone:checked ~ .evs-head .h-done{display:block}
+.viewall{display:none}#tabDone:checked ~ .evs-head .viewall{display:inline-block}
+#tabDone:checked ~ .p-up{display:none}#tabDone:checked ~ .p-done{display:block}
+.evx{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(24px,5vw,60px);align-items:center;padding:34px 0;border-top:2px dashed rgba(27,21,56,.2)}
+.evlist .evx:first-child{border-top:0;padding-top:10px}
+.evx-img{border:3px solid var(--ink);border-radius:26px;overflow:hidden;box-shadow:0 9px 0 var(--ink);aspect-ratio:16/9;background:var(--soft)}
+.evx-img img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s}.evx:hover .evx-img img{transform:scale(1.04)}
+.evx h3{font-size:clamp(28px,3.6vw,36px);line-height:1.06;margin:0}.evx h3 small{display:inline-block;vertical-align:middle;margin-left:8px;border-radius:999px;background:var(--ye);color:#1B1538;font:800 14px Nunito,sans-serif;padding:3px 12px}
+.evx-meta{display:flex;flex-wrap:wrap;gap:10px 28px;margin:18px 0 0;padding-bottom:22px;border-bottom:1px solid rgba(27,21,56,.18);color:var(--mute);font-weight:700;font-size:16px}
+.evx-meta span{display:inline-flex;align-items:center;gap:10px}
+.evx-desc{margin:22px 0 0;font-size:18px;line-height:1.55}
+.evx-cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px;margin:26px 0 0}
+.evx-go{color:var(--pk);font-weight:800;font-size:19px;border-bottom:3px solid var(--pk);padding-bottom:2px;text-decoration:none}.evx-go:hover{color:var(--ink);border-color:var(--ink)}
+.evx-more{font-weight:800;color:var(--ink);text-decoration:none}.evx-more:hover{color:var(--pk)}
+.p-done .evx:nth-child(n+4){display:none}#evAll:checked ~ .p-done .evx:nth-child(n+4){display:grid}
+@media(max-width:860px){.evx{grid-template-columns:1fr;gap:22px}.evs-side{align-items:flex-start;width:100%}.evtabs{max-width:100%;overflow-x:auto}}

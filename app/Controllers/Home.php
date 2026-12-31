@@ -73,7 +73,38 @@ class Home extends BaseController
             'metaDescription'=>'Juniorun promotes fitness among children so that today’s fit kid becomes tomorrow’s healthy adult. Learn why running matters for young people.',
             'metaKeywords'=>'fit kid healthy adult, kids fitness, promoting fitness in kids, healthy lifestyle for kids, fitness event for kids, fit kid, juniorun, running event for children, competitive run for kids, kids running event',
         ];
+        return view('frontend/pages/city_wise_events_gurgaon', $data);
+    }
+
+    public function newDelhiEvents(): string
+    {
+        $data = [
+            'pageTitle' => 'Event New Delhi | Juniorun',
+            'metaDescription'=>'Juniorun promotes fitness among children so that today’s fit kid becomes tomorrow’s healthy adult. Learn why running matters for young people.',
+            'metaKeywords'=>'fit kid healthy adult, kids fitness, promoting fitness in kids, healthy lifestyle for kids, fitness event for kids, fit kid, juniorun, running event for children, competitive run for kids, kids running event',
+        ];
         return view('frontend/pages/city_wise_events', $data);
+    }
+
+
+    public function jaipurEvents(): string
+    {
+        $data = [
+            'pageTitle' => 'Event Jaipur | Juniorun',
+            'metaDescription'=>'Juniorun promotes fitness among children so that today’s fit kid becomes tomorrow’s healthy adult. Learn why running matters for young people.',
+            'metaKeywords'=>'fit kid healthy adult, kids fitness, promoting fitness in kids, healthy lifestyle for kids, fitness event for kids, fit kid, juniorun, running event for children, competitive run for kids, kids running event',
+        ];
+        return view('frontend/pages/city_wise_events_jaipur', $data);
+    }
+
+     public function events(): string
+    {
+        $data = [
+            'pageTitle' => 'Events - Upcoming Events and Past Events | Juniorun',
+            'metaDescription'=>'Juniorun promotes fitness among children so that today’s fit kid becomes tomorrow’s healthy adult. Learn why running matters for young people.',
+            'metaKeywords'=>'fit kid healthy adult, kids fitness, promoting fitness in kids, healthy lifestyle for kids, fitness event for kids, fit kid, juniorun, running event for children, competitive run for kids, kids running event',
+        ];
+        return view('frontend/pages/events', $data);
     }
 
     public function singleEvent(): string

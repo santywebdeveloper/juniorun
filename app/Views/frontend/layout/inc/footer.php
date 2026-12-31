@@ -16,10 +16,11 @@
                 <h3>Know More</h3>
                 <a href="<?= base_url('/about/juniorun'); ?>">Juniorun</a>
                 <a href="<?= base_url('/about/fit-kid-healthy-adult'); ?>">Fit Kid. Healthy Adult.</a>
+                <a href="<?= base_url('/events'); ?>">Events</a>
 
             </div>
             <div>
-                <h3>Polices</h3>
+                <h3>Policies</h3>
                 <a href="<?= base_url('event-rules-regulations'); ?>">Event Rules &amp; Regulations</a>
                 <a href="<?= base_url('disclaimer'); ?>">Disclaimer</a>
                 <a href="<?= base_url('disclaimer'); ?>">Refund Policy</a>

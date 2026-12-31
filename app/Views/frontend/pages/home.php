@@ -11,7 +11,7 @@
                     <h1>Juniorun: India’s Only <em>Timed Competitive Run</em> for Juniors</h1>
                     <p class="s">Juniorun is a multi-city running event exclusively designed for children of all age groups to raise awareness and promote fitness.</p>
                     <div class="cta">
-                        <a class="btn pri" href="#register">Register Now</a>
+                        <a class="btn pri" href="#register">Registration opens 11 January<!-- Register Now --></a>
                         <a class="btn wh" href="#cities">Pick Your City</a>
                     </div>
                 </div>
@@ -25,8 +25,8 @@
                     <h2>Little Strides, <em>Big Confidence</em></h2>
                     <p class="s">Every stride builds a stronger child, and every finish line celebrates achievement.</p>
                     <div class="cta">
-                        <a class="btn ye" href="#categories">See Race Categories</a>
-                        <a class="btn wh" href="#events">View Events</a>
+                        <!-- <a class="btn ye" href="#categories">See Race Categories</a> -->
+                        <a class="btn wh" href="<?= base_url('/events'); ?>">View Events</a>
                     </div>
                 </div>
             </div>
@@ -75,7 +75,7 @@
                     </div>
                     <div class="evfoot">
                         <p>Registration: 11 January – 15 March 2027</p>
-                        <a class="btn pri" href="#register">Register Now</a>
+                        <a class="btn pri" href="#register">Registration opens 11 January <!-- Register Now --></a>
                     </div>
                 </article>
             </div>
@@ -120,7 +120,7 @@
         <h2 data-aos="fade-up">Where will your little runner start?</h2>
         <div class="tgrid">
             <div data-aos="fade-up" data-aos-delay="0">
-                <a class="tk c1" href="#events">
+                <a class="tk c1" href="<?= base_url('city/gurgaon'); ?>">
                     <div class="tt">
                         <span>Haryana</span>
                     </div>
@@ -133,14 +133,14 @@
                 </a>
             </div>
             <div data-aos="fade-up" data-aos-delay="150">
-                <a class="tk c2" href="#events">
+                <a class="tk c2" href="<?= base_url('city/new-delhi'); ?>">
                     <div class="tt"><span>Delhi</span></div>
                     <div class="cut"></div>
-                    <div class="tb"><h3>Juniorun New Delhi</h3><p>New Delhi, Delhi</p><span class="pill on">Upcoming edition</span><strong>See the event →</strong></div>
+                    <div class="tb"><h3>Juniorun New Delhi</h3><p>New Delhi, Delhi</p><span class="pill">Edition to be announced</span><strong>See the event →</strong></div>
                 </a>
             </div>
             <div data-aos="fade-up" data-aos-delay="300">
-                <a class="tk c3" href="#events">
+                <a class="tk c3" href="<?= base_url('city/jaipur'); ?>">
                     <div class="tt"><span>Rajasthan</span></div>
                     <div class="cut"></div>
                     <div class="tb"><h3>Juniorun Jaipur</h3><p>Jaipur, Rajasthan</p><span class="pill">Edition to be announced</span><strong>See the event →</strong></div>
@@ -176,12 +176,12 @@
             <h2 data-aos="fade-up">About Juniorun</h2>
             <p class="lead" data-aos="fade-up">JUNIORUN is a multi-city running event exclusively designed for children of all age groups to raise awareness and promote fitness. It is a sincere effort to bring lifestyle changes in today’s technology-driven centennials by encouraging them and providing them the platform to stay healthy.</p>
             <p class="lead" data-aos="fade-up"><strong>Juniorun is the only timed competitive run for juniors in India.</strong></p>
-            <p style="margin-top:22px"><a class="btn pri" data-aos="zoom-in" data-aos-delay="200" href="#about">Read More</a></p>
+            <p style="margin-top:22px"><a class="btn pri" data-aos="zoom-in" data-aos-delay="200" href="<?= base_url('/about/juniorun'); ?>">Read More</a></p>
         </div>
         <div data-aos="fade-right">
             <div class="polaroid">
                 <img alt="Kids in costumes at the Juniorun Parent-Child Costume Run, a kids running event in Gurgaon" src="<?= base_url('public/frontend/img/').'about_us.jpg'; ?>" height="415"/>
-                <em>Costume run fun!</em>
+                <em>FIT KID, HEALTHY ADULT</em>
             </div>
         </div>
     </div>
@@ -334,7 +334,119 @@
     </div>
 </section>
 
-<section class="soft" id="events">
+<section class="soft evs" id="events">
+  <div class="wrap">
+    <!-- tabs and "View All" work with plain CSS (radio and checkbox), no JavaScript -->
+    <input type="radio" name="evtab" id="tabUp" class="evt-r" checked>
+    <input type="radio" name="evtab" id="tabDone" class="evt-r">
+    <input type="checkbox" id="evAll" class="evt-r">
+    <div class="evs-head">
+      <div><p class="km" data-aos="fade-up">Kids running events</p>
+        <h2 class="h-up" data-aos="fade-up">Register for<br>Upcoming Events</h2><h2 class="h-done">Register for<br>Completed Events</h2></div>
+      <div class="evs-side" data-aos="fade-up" data-aos-delay="120">
+        <label for="evAll" class="viewall"><span class="v-more">View All</span><span class="v-less">Show less</span></label>
+        <div class="evtabs" role="group" aria-label="Event type"><label for="tabUp">Upcoming Events</label><label for="tabDone">Completed Events</label></div>
+      </div>
+    </div>
+    <div class="evlist p-up">
+
+      <article class="evx" data-aos="fade-up" data-aos-delay="0">
+        <a class="evx-more" href="<?= base_url('/events/juniorun-gurgaon-2027'); ?>">
+            <div class="evx-img">
+            <img src="https://cdn.citywoofer.com/events/large/O0eAfCxNCT_1795412816219.jpg" alt="Children at the start line of a Juniorun race" loading="lazy">
+            </div>
+        </a>
+        <div class="evx-txt">
+          <a class="evx-more" href="<?= base_url('/events/juniorun-gurgaon-2027'); ?>"><h3>Juniorun Gurgaon 2027</h3></a>
+          <p class="evx-meta">
+            <span>
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>
+              </svg>DLF CyberHub, Gurgaon
+            </span>
+            <span>
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="16" rx="3"/>
+                <path d="M3 10h18M8 3v4M16 3v4"/>
+              </svg>Sunday, 4 April 2027
+            </span>
+          </p>
+          <p class="evx-desc">Juniorun Gurgaon 2027 is India’s only timed competitive run for juniors, coming to Gurgaon. Four races for every young runner: the Costume Run, The Starters, The Edge and The Champs. Registration: 11 January – 15 March 2027.</p>
+          <p class="evx-cta">
+            <a class="evx-go" href="#register">Registration Open 11 January<!-- Register Now --></a>
+            <a class="evx-more" href="<?= base_url('/events/juniorun-gurgaon-2027'); ?>">Event details →</a>
+          </p>
+        </div>
+
+      </article>
+      
+      <article class="evx" data-aos="fade-up" data-aos-delay="150">
+        <div class="evx-img">
+          <img src="https://cdn.citywoofer.com/events/large/JkrZd0VMvO_1785236422404.jpg" alt="Juniorun kids run in New Delhi" loading="lazy">
+        </div>
+        <div class="evx-txt">
+          <h3>Juniorun New Delhi 2027 <small>5th Edition</small></h3>
+          <p class="evx-meta">
+            <span><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>To Be Announced<!-- Jawaharlal Nehru Stadium, New Delhi -->
+            </span>
+            <span><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>To Be Announced<!-- Sunday, 18 April 2027 --></span>
+          </p>
+          <p class="evx-desc">The 5th edition of Juniorun New Delhi takes over Jawaharlal Nehru Stadium with real timing, real medals and a family cheering at the finish. Registration: 23 January – 23 March 2027.</p>
+          <p class="evx-cta">
+            <a class="evx-go" href="#register">To Be Announced<!-- Register Now --></a>
+            <a class="evx-more" href="#">Event details →</a>
+          </p>
+        </div>
+      </article>
+    </div>
+    <div class="evlist p-done">
+      <article class="evx" data-aos="fade-up" data-aos-delay="0">
+        <div class="evx-img">
+          <img src="https://juniorun.com/public/jnevents/images/slider/thanks_to_all_juniorunners_common_banner_website479a8601-54a0-4e08-beae-6d5863fb0da7.jpg" alt="Girls cheering with a trophy at a Juniorun event" loading="lazy">
+        </div>
+        <div class="evx-txt">
+          <h3>Juniorun Gurgaon 2020</h3>
+          <p class="evx-meta">
+            <span><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Gurgaon</span>
+            <span><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>8 February 2020</span>
+          </p>
+          <p class="evx-desc">A timed kids running event for children of all age groups, with real timing, real medals and a family cheering at the finish.</p>
+          <p class="evx-cta"><a class="evx-more" href="https://juniorun.com/events/juniorun-gurgaon-2020">Event details →</a></p>
+        </div>
+      </article>
+      <article class="evx" data-aos="fade-up" data-aos-delay="100">
+        <div class="evx-img">
+          <img src="https://juniorun.com/public/jnevents/images/slider/tenka to all-1.jpg" alt="Children running along the red carpet at Juniorun" loading="lazy">
+        </div>
+        <div class="evx-txt">
+          <h3>Juniorun New Delhi, 4th Edition</h3>
+          <p class="evx-meta">
+            <span><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>New Delhi</span>
+            <span><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>6 October 2019</span>
+          </p>
+          <p class="evx-desc">A timed kids running event for children of all age groups, with real timing, real medals and a family cheering at the finish.</p><p class="evx-cta"><a class="evx-more" href="https://juniorun.com/events/juniorun-new-delhi-4th-edition">Event details →</a></p>
+        </div>
+      </article>
+      <article class="evx" data-aos="fade-up" data-aos-delay="200">
+        <div class="evx-img">
+          <img src="https://juniorun.com/public/jnevents/images/slider/Thanks to all juniorunners common Banner 1.jpg" alt="Kids in costumes at a Juniorun event" loading="lazy">
+        </div>
+        <div class="evx-txt">
+          <h3>Juniorun Jaipur, 4th Edition</h3>
+          <p class="evx-meta">
+            <span><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Jaipur</span>
+            <span><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>18 August 2019</span>
+          </p>
+          <p class="evx-desc">A timed kids running event for children of all age groups, with real timing, real medals and a family cheering at the finish.</p><p class="evx-cta">
+            <a class="evx-more" href="https://juniorun.com/events/juniorun-jaipur-4th-edition18th-aug-2019">Event details →</a>
+          </p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- <section class="soft" id="events">
     <div class="wrap">
         <div class="head">
             <div>
@@ -342,19 +454,19 @@
                 <h2 data-aos="fade-up">Juniorun Events</h2>
                 <p class="lead" data-aos="fade-up">Next edition and past Juniorun events in Gurgaon, New Delhi and Jaipur.</p>
             </div>
-            <!-- <a class="btn pri" data-aos="zoom-in" data-aos-delay="200" href="#events">View All Events</a> -->
+            <a class="btn pri" data-aos="zoom-in" data-aos-delay="200" href="#events">View All Events</a>
         </div>
         <div class="bibs">
-            <!-- <div class="bib ghost" data-aos="fade-up">
+            <div class="bib ghost" data-aos="fade-up">
                 <span class="t">Next edition</span>
-                <h3>Next edition</h3>
-                <p class="m">Next edition dates coming soon. Call 98186 16017.</p>
-                <a class="btn pri" href="#register">Register Now</a>
-            </div> -->
+                <h3>Juniorun Gurgaon 2027</h3>
+                <p class="m">Sunday, 4 April 2027 Next edition dates coming soon. Call 98186 16017.</p>
+                <a class="btn pri" href="#register">Registration opens 11 January</a>
+            </div>
             <div class="bib" data-aos="fade-up" data-aos-delay="150">
-                <span class="t">Latest</span>
+                <span class="t">1st Edition</span>
                 <h3>Juniorun Gurgaon 2020</h3>
-                <p class="m">8 February 2020 · Gurgaon</p>
+                <p class="m">Sunday, 8 Feb 2020 · Gurgaon</p>
                 <a class="btn" href="https://juniorun.com/events/juniorun-gurgaon-2020">Event details</a>
             </div>
             <div class="bib" data-aos="fade-up" data-aos-delay="300">
@@ -389,7 +501,7 @@
             </div>
         </div>
     </div>
-</section>
+</section> -->
 
 <!-- <section id="runners">
     <div class="wrap">
@@ -452,31 +564,31 @@
                 <div class="b">
                     <span aria-hidden="true" class="ic">🛡️</span>
                     <h3>Safe and supervised</h3>
-                    <p>Every child runs with the consent of a parent or guardian. Check-in and supervision details for race day will be shared.</p>
+                    <p>Every child takes part with a parent's or guardian's consent. Check-in and safety details will be shared before race day.</p>
                 </div>
             </div>
             <div class="card" data-aos="fade-up" data-aos-delay="150">
                 <div class="b">
                     <span aria-hidden="true" class="ic">🏫</span>
                     <h3>Schools and Groups</h3>
-                    <p>For school, club and bulk registrations, call or WhatsApp us on 98186 16017 and we will help with your entries.</p>
-                    <div style="padding-top:10px">
+                    <p>For school, club and group registrations, write to us at <a href="mailto:juniorungrr@gmail.com">juniorungrr@gmail.com.</a></p>
+                    <!-- <div style="padding-top:10px">
                         <a class="btn pri" href="https://wa.me/919818616017">WhatsApp us</a>
-                    </div>
+                    </div> -->
                 </div>
             </div>
             <div class="card" data-aos="fade-up" data-aos-delay="300">
                 <div class="b">
                     <span aria-hidden="true" class="ic">🎂</span>
                     <h3>Age Rule</h3>
-                    <p>The minimum age for each category, counted on race day.</p>
+                    <p>Age is counted on race day. Costume Run: under 12, with a parent. 3 KM: 4-15. 5 KM: 8-18. 10 KM: 12-18.</p>
                 </div>
             </div>
         </div>
     </div>
 </section>
 
-<section class="soft" id="more">
+<!-- <section class="soft" id="more">
     <div class="wrap">
         <p class="km" data-aos="fade-up">Know more</p>
         <h2 data-aos="fade-up">More from Juniorun</h2>
@@ -484,7 +596,7 @@
             <div data-aos="zoom-in-up">
                 <h3>About GRR</h3>
                 <p>The team behind Juniorun</p>
-                <a href="http://www.gurgaonroadrunners.com/">Know more →</a>
+                <a href="#">Know more →</a>
             </div>
             <div data-aos="zoom-in-up" data-aos-delay="150">
                 <h3>Boot Camps</h3>
@@ -508,24 +620,24 @@
             </div>
         </div>
     </div>
-</section>
+</section> -->
 
 <!-- <div class="finish"></div> -->
 
-<!-- <section class="final" id="register">
+<section class="final" id="register">
     <div class="wrap">
-        <div class="pic">
+        <!-- <div class="pic">
             <img alt="Kids at the Juniorun New Delhi start" data-aos="zoom-in" loading="lazy" src="<?= base_url('public/frontend/img/').'book-slot-banner.jpg'; ?>"/>
             
             <img alt="Children racing to the Juniorun finish line" data-aos="zoom-in" data-aos-delay="150" loading="lazy" src="<?= base_url('public/frontend/img/').'book-slot-banner_2.jpg'; ?>"/>
             
             <img alt="School champions celebrating with a trophy" data-aos="zoom-in" data-aos-delay="300" loading="lazy" src="<?= base_url('public/frontend/img/').'book-slot-banner_3.jpg'; ?>"/>
-        </div>
-        <h2 data-aos="fade-up">Book Your Race Slot Now</h2>
-        <p class="lead" data-aos="fade-up" style="margin:18px 0 0;color:#EDE9FA">Next edition dates coming soon. Call 98186 16017.</p>
-        <div class="cta"><a class="btn ye" data-aos="zoom-in" data-aos-delay="200" href="#register">Register Now</a></div>
+        </div> -->
+        <h3 data-aos="fade-up">Juniorun is an intellectual property of GRR Salubrity and Events Pvt. Ltd.</h3>
+        <!-- <p class="lead" data-aos="fade-up" style="margin:18px 0 0;color:#EDE9FA">Next edition dates coming soon. Call 98186 16017.</p> -->
+        <!-- <div class="cta"><a class="btn ye" data-aos="zoom-in" data-aos-delay="200" href="#register">Register Now</a></div> -->
     </div>
-</section> -->
+</section>
 
 <!-- <section id="sponsors" style="padding:44px 0">
     <div class="wrap">

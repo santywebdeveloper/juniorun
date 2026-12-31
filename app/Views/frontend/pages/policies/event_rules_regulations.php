@@ -7,7 +7,7 @@
             <p data-aos="fade-up">Please read before registering your child for Juniorun</p>
         </div>
     </div>
-    <div class="finish"></div>
+    <!-- <div class="finish"></div> -->
     <div class="wrap doc">
         <p class="draft">Draft for legal review before publishing</p>
         <article class="sheet">

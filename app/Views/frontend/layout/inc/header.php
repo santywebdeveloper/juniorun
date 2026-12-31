@@ -24,16 +24,16 @@
         <div class="item"><a href="#events">Cities</a>
             <div class="mega">
                 <a href="<?= base_url('city/gurgaon'); ?>">Juniorun Gurgaon</a>
-                <a href="<?= base_url('city/gurgaon'); ?>">Juniorun New Delhi</a>
-                <a href="<?= base_url('city/gurgaon'); ?>">Juniorun Jaipur</a>
+                <a href="<?= base_url('city/new-delhi'); ?>">Juniorun New Delhi</a>
+                <a href="<?= base_url('city/jaipur'); ?>">Juniorun Jaipur</a>
             </div>
         </div>
-        <div class="item"><a href="#more">Events</a>
-            <div class="mega">
-                <a href="<?= base_url('events/juniorun-gurgaon-2027'); ?>">Juniorun New Delhi 2027<small>5th Edition</small></a>
-                <a href="<?= base_url('events/juniorun-gurgaon-2027'); ?>">2nd Edition</a>
+        <div class="item"><a href="<?= base_url('events'); ?>">Events</a>
+            <!-- <div class="mega">
+                <a href="<= base_url('events/juniorun-gurgaon-2027'); ?>">Juniorun New Delhi 2027<small>5th Edition</small></a>
+                <a href="<= base_url('events/juniorun-gurgaon-2027'); ?>">2nd Edition</a>
                 <a href="#events">Past Events<small>Gurgaon, New Delhi, Jaipur</small></a>
-            </div>
+            </div> -->
         </div>
         <div class="item"><a href="<?= base_url('contact-us'); ?>">Contact</a></div>
         <!-- <a class="btn pri" href="#register">Register Now</a> -->

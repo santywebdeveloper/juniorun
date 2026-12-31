@@ -7,7 +7,7 @@
         <p data-aos="fade-up">For parents and guardians of children taking part in Juniorun</p>
     </div>
 </div>
-<div class="finish"></div>
+<!-- <div class="finish"></div> -->
 <div class="wrap doc">
     <p class="draft">Draft for legal review</p>
     <article class="sheet">

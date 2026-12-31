@@ -2,7 +2,7 @@
 <?= $this->section('content'); ?>
 
 <section class="ev-slider" aria-roledescription="carousel" aria-label="Juniorun Gurgaon 2027 photos">
-    <div class="evs">
+    <div class="evs evs-santy">
         <div class="evsl on" role="img" aria-label="Boys running on a track on a sunny day" style="background-image:url('https://images.pexels.com/photos/2310482/pexels-photo-2310482.jpeg?auto=compress&cs=tinysrgb&w=1920'),url('https://images.pexels.com/photos/2310482/pexels-photo-2310482.jpeg?auto=compress&cs=tinysrgb&w=1920')"></div>
         <div class="evsl" role="img" aria-label="A group of children running outdoors in daylight" style="background-image:url('https://images.pexels.com/photos/37698358/pexels-photo-37698358.jpeg?auto=compress&cs=tinysrgb&w=1920'),url('https://images.pexels.com/photos/37698358/pexels-photo-37698358.jpeg?auto=compress&cs=tinysrgb&w=1920')"></div>
     </div>
@@ -83,7 +83,7 @@
             </div>
             <div data-aos="fade-up">
                 <dt>Registration</dt>
-                <dd>Opens 11 January 2027 · Closes 15 March 2027</dd>
+                <dd>· Opens 11 January 2027 <br>· Closes 15 March 2027</dd>
             </div>
             <div data-aos="fade-up">
                 <dt>Fees</dt>
@@ -91,11 +91,7 @@
             </div>
             <div data-aos="fade-up">
                 <dt>Bib Expo</dt>
-                <dd>Friday, 2 April and Saturday, 3 April 2027 · 12:00 PM to 7:00 PM · Decathlon Sports, CyberHub, Gurgaon <a class="mapl" href="https://www.google.com/maps/search/?api=1&query=Decathlon+Sports+CyberHub+Gurgaon" target="_blank" rel="noopener">View on Google Maps</a></dd>
-            </div>
-            <div data-aos="fade-up">
-                <dt>Flag-off and cut-off times</dt>
-                <dd><span class="tba">To be announced</span></dd>
+                <dd>· Friday, 2 April and Saturday, 3 April 2027 <br>· 12:00 PM to 7:00 PM <br>· Decathlon Sports, CyberHub, Gurgaon <a class="mapl" href="https://www.google.com/maps/search/?api=1&query=Decathlon+Sports+CyberHub+Gurgaon" target="_blank" rel="noopener">View on Google Maps</a></dd>
             </div>
         </dl>
     </div>

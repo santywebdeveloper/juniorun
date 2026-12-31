@@ -102,7 +102,7 @@
 
             </div>
 
-            <figcaption>The Costume Run</figcaption>
+            <figcaption>Age-appropriate races for children</figcaption>
 
         </figure>
 
@@ -112,7 +112,7 @@
 
             <h2 data-aos="fade-up">A celebration of fitness, courage and joy</h2>
 
-            <p data-aos="fade-up">Juniorun is more than a kids marathon-style race. It is a celebration of fitness, courage and joy. Every young runner in the timed categories gets a finish time to be proud of, and the Costume Run gives the youngest children a playful first start line. Parents, schools and running clubs are an important part of the day, cheering at the start and the finish.</p>
+            <p data-aos="fade-up">Juniorun is more than a kids marathon-style race. It is a celebration of fitness, courage and joy. Every young runner in the timed categories gets a finish time to be proud of, and the Age-appropriate races for children gives the youngest children a playful first start line. Parents, schools and running clubs are an important part of the day, cheering at the start and the finish.</p>
 
         </div>
 
@@ -134,9 +134,37 @@
 
             <li data-aos="fade-up">
 
+                <span class="yr">2015</span>
+
+                <div class="evs" style="aspect-ratio: 0;min-height: 0;">
+
+                    <div class="evc"><b>Juniorun Jaipur, 1st Edition</b><em></em></div>
+
+                    <div class="evc"><b>Juniorun New Delhi, 1st Edition</b><em></em></div>
+
+                </div>
+
+            </li>
+
+            <li data-aos="fade-up">
+
+                <span class="yr">2016</span>
+
+                <div class="evs" style="aspect-ratio: 0;min-height: 0;">
+
+                    <div class="evc"><b>Juniorun Jaipur, 2nd Edition</b><em>24 September</em></div>
+
+                    <div class="evc"><b>Juniorun New Delhi, 2nd Edition</b><em>26 November</em></div>
+
+                </div>
+
+            </li>
+
+            <li data-aos="fade-up">
+
                 <span class="yr">2018</span>
 
-                <div class="evs" style="aspect-ratio: 0;">
+                <div class="evs" style="aspect-ratio: 0;min-height: 0;">
 
                     <div class="evc"><b>Juniorun Jaipur, 3rd Edition</b><em>19 August</em></div>
 
@@ -150,7 +178,7 @@
 
                 <span class="yr">2019</span>
 
-                <div class="evs" style="aspect-ratio: 0;">
+                <div class="evs" style="aspect-ratio: 0;min-height: 0;">
 
                     <div class="evc"><b>Junior Duathlon Season 4</b><em>3 February</em></div>
 
@@ -166,7 +194,7 @@
 
                 <span class="yr">2020</span>
 
-                <div class="evs" style="aspect-ratio: 0;">
+                <div class="evs" style="aspect-ratio: 0;min-height: 0;">
 
                     <div class="evc"><b>Juniorun Gurgaon 2020</b><em>8 February</em></div>
 
@@ -178,9 +206,9 @@
 
                 <span class="yr sx">2027</span>
 
-                <div class="evs" style="aspect-ratio: 0;">
+                <div class="evs" style="aspect-ratio: 0;min-height: 0;">
 
-                    <div class="evc"><b>Juniorun Gurgaon 2027</b><em>4 April, working date</em></div>
+                    <div class="evc"><b>Juniorun Gurgaon 2027</b><em>4 April, 2027</em></div>
 
                 </div>
 
