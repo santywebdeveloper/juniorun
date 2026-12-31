@@ -14,6 +14,24 @@
     </div>
 </section>
 
+<nav class="esn" aria-label="Juniorun Gurgaon 2027 pages">
+    <div class="wrap esn-in">
+        <a class="esn-ev" href="#">Gurgaon 2027</a>
+        <!-- <a class="on" href="juniorun-gurgaon-2027.html" aria-current="page">Overview</a> -->
+        <div class="esn-tabs">
+            <!-- <a class="on" href="juniorun-gurgaon-2027.html" aria-current="page">Overview</a> -->
+        </div>
+        <details class="esn-jump">
+            <summary>Race Day Information</summary>
+            <nav aria-label="On this page">
+                <a href="<?= base_url('/events/juniorun-gurgaon-2027/bib-expo'); ?>">Bib Expo</a>
+                <a href="<?= base_url('/events/juniorun-gurgaon-2027/race-day-information'); ?>">Race Day Info</a>
+                <a href="<?= base_url('/events/juniorun-gurgaon-2027/faqs'); ?>">FAQs</a>
+            </nav>
+        </details>
+    </div>
+</nav>
+
 <section class="ev-info">
     <div class="wrap evi">
         <div>
